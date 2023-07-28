@@ -1,2 +1,7 @@
 # Error Codes
-## Sorry!  This page needs to be redone!
+## Before, or during bootloader
+[Black screen](limine-issues#black-screen)  
+[Error message](limine-issues#error-message)  
+
+## After selecting "Techflash OS" from bootloader menu
+[Black screen](early-boot-issues#black-screen)
