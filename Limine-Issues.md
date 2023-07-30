@@ -5,7 +5,7 @@ Issues that are related to Techflash OS's bootloader, [Limine](https://github.co
 ## Black screen
 
 Either your PC isn't compatible with Limine (unlikely), or the image was created incorrectly.  
-If you made the image yourself, go back through the console logs and look for any errors.
+If you made the image yourself, go back through the console logs and look for any errors.  
 If you downloaded the precompiled image from the GitHub releases tab, please submit a GitHub issue right here.
 
 ## Error message
