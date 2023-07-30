@@ -1,5 +1,5 @@
 # Error Codes
-## Before, or during bootloader
+## [Before, or during bootloader (Limine issues)](limine-issues)
 [Black screen](limine-issues#black-screen)  
 [Error message](limine-issues#error-message)  
 
