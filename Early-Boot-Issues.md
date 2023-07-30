@@ -8,4 +8,4 @@ In order to know what went wrong, you will likely need to use serial debugging.
 
 ## Error message
 
-This is currently impossible.  Are you sure you aren't confusing it with [Limine Issues](/limine-issues)?
+This is currently impossible.  Are you sure you aren't confusing it with [Limine Issues](limine-issues)?
